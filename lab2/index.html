@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - Поліна Гага</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        header h1 {
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <header id="main-header">
+        <h1>Поліна Гага Вадимівна</h1>
+        <p style="font-style: italic; opacity: 0.9;">Веброзробниця</p>
+        <button id="theme-toggle" class="theme-btn">Змінити тему</button>
+    </header>
+
+    <main class="cv-container">
+        <section class="card">
+            <h2>Досвід роботи</h2>
+            <ul>
+                <li><strong>Навчальні проєкти:</strong> Розробка веб-застосунків під час навчання.</li>
+            </ul>
+        </section>
+        <section class="card">
+            <h2>Освіта</h2>
+            <p>Національний університет "Львівська Політехніка", Спеціальність "Кібербезпека" (2025–2029)</p>
+        </section>
+        <section class="card" id="comments-section">
+            <h2>Відгуки роботодавців</h2>
+            <div id="comments-container">Завантаження коментарів...</div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Поліна Гага. Усі права захищено.</p>
+        <div id="system-info"></div>
+    </footer>
+
+    <div id="feedback-modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close-btn">&times;</span>
+            <h3>Зворотний зв'язок</h3>
+            <form action="https://formspree.io/f/mjywpdla" method="POST">
+                <input type="text" name="name" placeholder="Ім'я" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="tel" name="phone" placeholder="Номер телефону" required>
+                <textarea name="message" rows="4" placeholder="Повідомлення" required></textarea>
+                <button type="submit">Надіслати</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
